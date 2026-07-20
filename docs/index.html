@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excavation Risk Intelligence | KartaSoft</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A live map that rates every planned excavation by how likely it is to hit an underground gas pipe, and how serious the impact would be if it did. This demonstration uses simulated data, not real customer information.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KartaSoft">
+<meta property="og:title" content="Excavation Risk Intelligence | KartaSoft">
+<meta property="og:description" content="A live map that rates every planned excavation by how likely it is to hit an underground gas pipe, and how serious the impact would be if it did. This demonstration uses simulated data, not real customer information.">
+<meta property="og:url" content="https://kartasoft.github.io/excavation-risk-demo/">
+<meta property="og:image" content="https://kartasoft.github.io/excavation-risk-demo/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Map of simulated excavation tickets and gas pipes in Columbus, Ohio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Excavation Risk Intelligence | KartaSoft">
+<meta name="twitter:description" content="A live map that rates every planned excavation by how likely it is to hit an underground gas pipe, and how serious the impact would be if it did. This demonstration uses simulated data, not real customer information.">
+<meta name="twitter:image" content="https://kartasoft.github.io/excavation-risk-demo/og.png">
+<style>
+  :root { color-scheme: light dark; --fg:#1f2937; --bg:#f8fafc; --card:#fff;
+           --muted:#4b5563; --line:#e5e7eb; --accent:#2563EB; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e5e7eb; --bg:#0f172a; --card:#111827; --muted:#9ca3af;
+             --line:#1f2937; --accent:#60a5fa; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:var(--fg);
+    background:var(--bg); line-height:1.55; }
+  
+  .kh { flex:0 0 46px; height:46px; box-sizing:border-box; background:#142231;
+    padding:0 12px; display:flex; align-items:center; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    position:relative; z-index:1100; }
+  .kh-brand { color:#ffffff; font-weight:700; font-size:16px; white-space:nowrap; }
+  .kh-div { flex:0 0 1px; width:1px; height:22px; background:#4b5d70; margin:0 12px; }
+  .kh-title { color:#c9d6e3; font-size:15px; white-space:nowrap; overflow:hidden;
+    text-overflow:ellipsis; min-width:0; }
+  .kh-right { margin-left:auto; padding-left:14px; display:flex; align-items:center;
+    gap:18px; white-space:nowrap; flex:0 0 auto; }
+  .kh-right, .kh-right a { color:#d7e3ef; font-size:13.5px; }
+  .kh-right a { text-decoration:none; }
+  .kh-right a:hover, .kh-right a:focus-visible { text-decoration:underline; }
+  @media (max-width:699.98px) { .kh-note { display:none; } }
+
+  .wrap { max-width:820px; margin:0 auto; padding:40px 24px 64px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 12px; letter-spacing:-.01em; }
+  .lede { font-size:18px; color:var(--fg); margin:0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:22px; margin:20px 0; }
+  .card h2 { font-size:19px; margin:0 0 6px; }
+  .card p { margin:0; color:var(--muted); }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; margin:26px 0 8px; }
+  .btn { display:inline-block; background:#2563EB; color:#fff;
+    padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none;
+    font-size:15px; }
+  .btn.ghost { background:transparent; color:var(--accent);
+    border:1.5px solid var(--accent); }
+  ul { padding-left:20px; margin:8px 0 0; } li { margin:7px 0; }
+  footer { margin-top:40px; color:var(--muted); font-size:13px; }
+  @media (max-width:520px) { h1 { font-size:28px; } .wrap { padding-top:28px; } }
+</style>
+</head>
+<body>
+<header class="kh">
+  <span class="kh-brand">KartaSoft</span><span class="kh-div" aria-hidden="true"></span><span class="kh-title">Excavation Risk Intelligence</span>
+  <nav class="kh-right"><span class="kh-note">Simulated data, not real customer information</span><a href="./map.html">Map</a></nav>
+</header>
+<main class="wrap">
+  <h1>Excavation risk, ticket by ticket</h1>
+  <p class="lede">A live map that rates every planned excavation by how likely it is to hit an underground gas pipe, and how serious the impact would be if it did. This demonstration uses simulated data, not real customer information.</p>
+
+  <div class="btns">
+    <a class="btn" href="./map.html">Open the interactive map</a>
+    
+  </div>
+
+  <section class="card">
+    <h2>What the map shows</h2>
+    <ul>
+      <li>One simulated day of excavation tickets in Columbus, Ohio. Each
+      ticket is rated high, moderate or low priority.</li>
+      <li>Gas mains and service lines in gray. Inside a dig area, each pipe is
+      colored by its own vulnerability, from green to red.</li>
+      <li>Click a ticket for its damage likelihood, its impact, and the eight
+      factors behind them. Click a pipe for its material, age and the
+      customers it feeds.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>How the data was made</h2>
+    <p>Streets and buildings are public OpenStreetMap data. The pipe network,
+    tickets, excavators and risk scores are simulated from public industry
+    statistics and engineering assumptions. No utility data is used.</p>
+  </section>
+
+  <footer>KartaSoft demonstration on simulated data. It contains no data from
+  any utility.</footer>
+</main>
+</body>
+</html>

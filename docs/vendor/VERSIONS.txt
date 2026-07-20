@@ -1,0 +1,9 @@
+Vendored, unmodified npm package files for the public demo (no CDN at runtime).
+Fetched 2026-12-07 from registry.npmjs.org; each tarball verified against the
+registry's sha512 "integrity" value before extraction.
+
+leaflet                         1.9.4   dist/leaflet.js, dist/leaflet.css, dist/images/, LICENSE
+maplibre-gl                     5.24.1  dist/maplibre-gl.js, dist/maplibre-gl.css, LICENSE.txt
+@maplibre/maplibre-gl-leaflet   0.1.4   leaflet-maplibre-gl.js (== dist/leaflet-maplibre-gl.js), LICENSE
+
+Source maps are not shipped; the sourceMappingURL comments are left as published.
